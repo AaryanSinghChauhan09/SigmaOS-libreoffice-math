@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-libreoffice-math"
+version = "0.1.0"
+category = "libreoffice"
+description = "LibreOffice Math formula editor integration for SigmaOS"
