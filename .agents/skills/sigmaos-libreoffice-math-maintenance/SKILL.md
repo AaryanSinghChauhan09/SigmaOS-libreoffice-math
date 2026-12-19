@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libreoffice-math-maintenance
-description: Maintain SigmaOS-libreoffice-math (system): LibreOffice Math formula editor integration for SigmaOS
+description: "Maintain SigmaOS-libreoffice-math (system): LibreOffice Math formula editor integration for SigmaOS"
 ---
 
 # SigmaOS-libreoffice-math Maintenance & Parity Skill
